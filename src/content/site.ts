@@ -6,8 +6,7 @@ export const site = {
   tagline: "We make the mirage real.",
   description:
     "Mirage Consulting designs, builds and runs software, applied AI, 3D and gamified experiences, from first sketch to production. A brand of Mirage Capital Ventures FZE.",
-  // TODO: switch to a mirage.consulting mailbox once it exists.
-  email: "info@miragecapitalventures.com",
+  email: "hello@mirage.consulting",
   parent: {
     name: "Mirage Capital Ventures FZE",
     url: "https://miragecapitalventures.com",
